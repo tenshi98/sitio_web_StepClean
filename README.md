@@ -1,4 +1,4 @@
-# sitio_web_StepClean
+# Sitio Web StepClean
 
 ## Tabla de Contenidos
 - [Tecnologías utilizadas](#tecnologías-utilizadas)
